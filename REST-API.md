@@ -1,0 +1,1 @@
+So we create the REST API using an API gateway form aws
