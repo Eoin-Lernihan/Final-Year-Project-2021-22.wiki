@@ -1,1 +1,1 @@
-So we create the REST API using an API gateway form aws. In order to set up API gateway we need to give the ARN(https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html) 
+So I create the REST API using an API gateway form aws. In order to set up API gateway I need to give the ARN(https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html). We deployed the API to path of https://profcj2y43.execute-api.us-east-2.amazonaws.com/Deploy_Example. In order to test I add slash /pet to the context path
