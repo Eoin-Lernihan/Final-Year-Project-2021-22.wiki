@@ -1,1 +1,1 @@
-So we create the REST API using an API gateway form aws
+So we create the REST API using an API gateway form aws. In order to set up API gateway we need to give the ARN(https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html) 
